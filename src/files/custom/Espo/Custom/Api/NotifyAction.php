@@ -13,8 +13,8 @@ class NotifyAction implements Action
 {
 
     public function __construct(
-        private NtfyService $ntfy)
-    {}
+        private NtfyService $ntfy
+    ) {}
 
     public function process(Request $request): Response
     {
