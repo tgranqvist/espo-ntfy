@@ -1,0 +1,12 @@
+{
+    "titles": {
+        "ntfy": "ntfy Notifications"
+    },
+    "fields": {
+        "ntfyServer": "Server URL",
+        "accessToken": "Access Token"
+    },
+    "help": {
+        "ntfy": "You can use the public instance or run your own server. More info on [ntfy.sh](https://ntfy.sh)."
+    }
+}

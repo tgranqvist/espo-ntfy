@@ -1,0 +1,14 @@
+{
+    "module": "TkjgNtfy",
+    "name": "TkjgNtfy",
+    "description": "An extension for sending notifications using ntfy.sh.",
+    "author": "Tom Granqvist",
+    "bundled": true,
+    "acceptableVersions": [
+        ">=9.1.0"
+    ],
+    "php": [
+        ">=8.2"
+    ],
+    "scripts": []
+}

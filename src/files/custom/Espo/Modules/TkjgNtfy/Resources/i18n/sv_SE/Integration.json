@@ -1,0 +1,6 @@
+{
+    "fields": {
+        "ntfyServer": "Server URL",
+        "accessToken": "Access Token"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "fields": {
+        "ntfyServer": "Palvelinosoite",
+        "accessToken": "Pääsytunnus"
+    }
+}

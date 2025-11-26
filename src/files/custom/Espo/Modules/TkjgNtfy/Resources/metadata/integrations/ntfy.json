@@ -1,0 +1,13 @@
+{
+    "view": "views/admin/integrations/edit",
+    "fields": {
+        "ntfyServer": {
+            "type": "url",
+            "required": true
+        },
+        "accessToken": {
+            "type": "password",
+            "required": true
+        }
+    }
+}

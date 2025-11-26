@@ -1,0 +1,5 @@
+{
+    "ntfyService": {
+        "className": "Espo\\Modules\\TkjgNtfy\\Services\\NtfyService"
+    }
+}

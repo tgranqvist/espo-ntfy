@@ -1,0 +1,8 @@
+[
+    {
+        "route": "/notify",
+        "method": "get",
+        "actionClassName": "Espo\\Custom\\Api\\NotifyAction",
+        "noAuth": true
+    }
+]
