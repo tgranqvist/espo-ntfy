@@ -4,6 +4,9 @@ An extension for sending notifications through [ntfy.sh][ntfy.sh]. It's configur
 There is no UI or built-in functionality for sending the notifications, but the service is easily
 injected into hooks, repos or other code.
 
+I created this extension mostly to learn about Espo CRM's [dependency injection][di], container services
+and their bindings.
+
 ## Sending notifications
 
 In e.g. an API action, you can do this once you have configured the integration.
@@ -258,3 +261,4 @@ npm update
 ```
 
 [ntfy.sh]: https://ntfy.sh
+[di]: https://docs.espocrm.com/development/di/
