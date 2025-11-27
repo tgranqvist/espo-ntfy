@@ -1,8 +1,8 @@
 # ntfy.sh for Espo CRM
 
 An extension for sending notifications through [ntfy.sh][ntfy.sh]. It's configured as an integration.
-There is no UI or built-in functionality for sending the notifications, but the service is  
-easily injected into hooks, repos or other code.
+There is no UI or built-in functionality for sending the notifications, but the service is easily
+injected into hooks, repos or other code.
 
 ## Sending notifications
 
