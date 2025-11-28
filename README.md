@@ -5,11 +5,13 @@ There is no UI or built-in functionality for sending the notifications, but the 
 injected into hooks, repos or other code.
 
 I created this extension mostly to learn about Espo CRM's [dependency injection][di], container services
-and their bindings.
+and their bindings. If the payload for the [webhooks][webhooks] feature was configurable, you could
+send ntfy notifications using that.
 
 ## Sending notifications
 
-In e.g. an API action, you can do this once you have configured the integration.
+1. Configure your integration at Administration > Integrations > ntfy
+2. In e.g. an API action, you can then do this
 
 ```
 use Espo\Core\Api\Action;
@@ -23,12 +25,12 @@ class NotifyAction implements Action
 {
 
     public function __construct(
-        private NtfyService $ntfy
+        private NtfyService $ntfy // <- service injected here
     ) {}
 
     public function process(Request $request): Response
     {
-        $this->ntfy->send("Espo", "Testing, 123", "Testing from Espo CRM");
+        $this->ntfy->send("Espo", "Testing, 123", "Testing from Espo CRM"); // service used here
 
         return ResponseComposer::json("ok");
     }
@@ -262,3 +264,4 @@ npm update
 
 [ntfy.sh]: https://ntfy.sh
 [di]: https://docs.espocrm.com/development/di/
+[webhooks]: https://docs.espocrm.com/administration/webhooks/
