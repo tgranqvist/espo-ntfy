@@ -30,7 +30,7 @@ class NotifyAction implements Action
 
     public function process(Request $request): Response
     {
-        $this->ntfy->send("Espo", "Testing, 123", "Testing from Espo CRM"); // service used here
+        $this->ntfy->send("Espo", "Testing, 123", "Testing from Espo CRM"); // <- service used here
 
         return ResponseComposer::json("ok");
     }
